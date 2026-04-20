@@ -137,7 +137,7 @@ class RAGTutor:
 
     def _call_gemini(self, prompt: str) -> str:
         """Call Gemini API for generation."""
-        api_key = os.getenv("GEMINI_API_KEY", "AIzaSyBZbKfCV_HA0LfSJJ7ZGEUo2HZmrcTXeIg").strip()
+        api_key = os.getenv("GEMINI_API_KEY", "").strip()
         if not api_key:
             raise ValueError("GEMINI_API_KEY is not set.")
 
